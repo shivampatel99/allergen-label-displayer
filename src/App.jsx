@@ -18,6 +18,7 @@ export default function App() {
     setError(null);
   };
 
+  
   const handleProcess = async () => {
     if (!file) return;
 
